@@ -1,0 +1,5 @@
+### Local test without token
+POST http://localhost:7072/alert
+Content-Type: application/json
+
+{ "test": "ok"}
